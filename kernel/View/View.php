@@ -14,7 +14,7 @@ class View implements ViewInterface
     ) {
     }
 
-    public function page(string $name): void
+    public function page(string $name, array $data = []): void
     {
         $viewPath = APP_PATH."/views/pages/$name.php";
 
@@ -23,6 +23,7 @@ class View implements ViewInterface
         }
 
         extract($this->defaultData());
+        extract(array_merge($this->defaultData(), $data));
 
         include $viewPath;
     }

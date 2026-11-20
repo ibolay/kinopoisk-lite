@@ -14,13 +14,18 @@ use App\Kernel\View\ViewInterface;
 abstract class Controller
 {
     private ViewInterface $view;
+
     private RequestInterface $request;
+
     private RedirectInterface $redirect;
+
     private SessionInterface $session;
+
     private StorageInterface $storage;
-    public function view(string $name): void
+
+    public function view(string $name, array $data = []): void
     {
-        $this->view->page($name);
+        $this->view->page($name, $data);
     }
 
     private DatabaseInterface $database;
