@@ -58,4 +58,9 @@ return [
         uri: '/kinopoisk-lite/admin/categories/add',
         action: [CategoryController::class, 'store']
     ),
+
+    Route::post(
+        uri: '/kinopoisk-lite/admin/categories/destroy',
+        action: [CategoryController::class, 'destroy']
+    ),
 ];
