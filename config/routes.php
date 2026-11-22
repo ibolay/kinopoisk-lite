@@ -63,4 +63,14 @@ return [
         uri: '/kinopoisk-lite/admin/categories/destroy',
         action: [CategoryController::class, 'destroy']
     ),
+
+    Route::get(
+        uri: '/kinopoisk-lite/admin/categories/update',
+        action: [CategoryController::class, 'edit']
+    ),
+
+    Route::post(
+        uri: '/kinopoisk-lite/admin/categories/update',
+        action: [CategoryController::class, 'update']
+    ),
 ];
