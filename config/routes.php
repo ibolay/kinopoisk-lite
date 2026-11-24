@@ -5,6 +5,7 @@ use App\Controllers\AdminController;
 use App\Controllers\CategoryController;
 use App\Controllers\HomeController;
 use App\Controllers\LoginController;
+use App\Controllers\MovieController;
 use App\Controllers\RegisterController;
 use App\Kernel\Router\Route;
 
@@ -72,5 +73,15 @@ return [
     Route::post(
         uri: '/kinopoisk-lite/admin/categories/update',
         action: [CategoryController::class, 'update']
+    ),
+
+    Route::get(
+        uri: '/kinopoisk-lite/admin/movies/add',
+        action: [MovieController::class, 'create']
+    ),
+
+    Route::post(
+        uri: '/kinopoisk-lite/admin/movies/add',
+        action: [MovieController::class, 'store']
     ),
 ];
