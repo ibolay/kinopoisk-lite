@@ -53,6 +53,13 @@ class MovieController extends Controller
         $this->redirect('/kinopoisk-lite/admin');
     }
 
+    public function destroy(): void
+    {
+        $this->service()->destroy($this->request()->input('id'));
+
+        $this->redirect('/kinopoisk-lite/admin');
+    }
+
     private function service(): MovieService
     {
         if (! isset($this->service)) {
