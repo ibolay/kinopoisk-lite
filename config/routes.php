@@ -89,4 +89,14 @@ return [
         uri: '/kinopoisk-lite/admin/movies/destroy',
         action: [MovieController::class, 'destroy']
     ),
+
+    Route::get(
+        uri: '/kinopoisk-lite/admin/movies/update',
+        action: [MovieController::class, 'edit']
+    ),
+
+    Route::post(
+        uri: '/kinopoisk-lite/admin/movies/update',
+        action: [MovieController::class, 'update']
+    ),
 ];
