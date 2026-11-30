@@ -99,4 +99,9 @@ return [
         uri: '/kinopoisk-lite/admin/movies/update',
         action: [MovieController::class, 'update']
     ),
+
+    Route::get(
+        uri: '/kinopoisk-lite/movie',
+        action: [MovieController::class, 'show']
+    ),
 ];
