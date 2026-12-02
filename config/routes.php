@@ -7,6 +7,7 @@ use App\Controllers\HomeController;
 use App\Controllers\LoginController;
 use App\Controllers\MovieController;
 use App\Controllers\RegisterController;
+use App\Controllers\ReviewController;
 use App\Kernel\Router\Route;
 
 return [
@@ -103,5 +104,10 @@ return [
     Route::get(
         uri: '/kinopoisk-lite/movie',
         action: [MovieController::class, 'show']
+    ),
+
+    Route::post(
+        uri: '/kinopoisk-lite/reviews/add',
+        action: [ReviewController::class, 'store']
     ),
 ];
