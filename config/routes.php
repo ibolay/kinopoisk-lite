@@ -110,4 +110,9 @@ return [
         uri: '/kinopoisk-lite/reviews/add',
         action: [ReviewController::class, 'store']
     ),
+
+    Route::get(
+        uri:  '/kinopoisk-lite/categories',
+        action: [CategoryController::class, 'index']
+    ),
 ];
